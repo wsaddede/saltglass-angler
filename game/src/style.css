@@ -1,0 +1,19 @@
+/* style.css — page shell for The Saltglass Angler. The game itself is canvas. */
+html, body {
+  margin: 0; height: 100%; overflow: hidden;
+  background: #0d2b3a;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#game {
+  /* Letterboxed 16:9: never stretch the scene on odd-shaped screens. */
+  position: fixed; inset: 0; margin: auto;
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block; touch-action: none; cursor: pointer;
+  background: linear-gradient(#f7b267, #14586b);
+}
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip-path: inset(50%); white-space: nowrap;
+}
